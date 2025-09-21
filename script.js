@@ -1,4 +1,3 @@
-// LISTA DE BRAINROTS (com nomes, imagens, preço de venda e ganho por segundo)
 const brainrots = [
   { nome: "Gattito Tacoto", raridade: "Galaxy", ganho: "2.9M/s", valor: "R$ 3,00", img: "Gattito Tacoto.png", desc: "Brainrot raro e poderoso" },
   { nome: "Job Job Job Sahur", raridade: "Gold", ganho: "5.7M/s", valor: "R$ 5,00", img: "jobjobjobsahur.png", desc: "Extremamente valioso" },
@@ -8,19 +7,16 @@ const brainrots = [
   { nome: "Los Hotspositos", raridade: "-", ganho: "20M/s", valor: "R$ 20,00", img: "loshotspositos.png", desc: "Ultra raro" },
   { nome: "Los Hotsposito", raridade: "-", ganho: "15M/s", valor: "R$ 15,00", img: "loshotsposito.png", desc: "Ultra raro" },
   { nome: "Los Tralalelitos", raridade: "Gold", ganho: "4.6M/s", valor: "R$ 4,50", img: "lostralalelitos.png", desc: "Gold clássico" },
-  { nome: "Sammyni Spyderini", raridade: "Normal", ganho: "1.9M/s", valor: "R$ 2,50", img: "SammyniSpyderini.png", desc: "Versão normal" },
-  { nome: "Sammyni Spyderini Galaxy", raridade: "Galaxy", ganho: "2.2M/s", valor: "R$ 2,90", img: "SammyniSpyderiniGalaxy.png", desc: "Versão Galaxy" },
-  { nome: "Sammyni Spyderini Gold", raridade: "Gold", ganho: "2.5M/s", valor: "R$ 2,90", img: "SammyniSpyderiniGold.png", desc: "Versão Gold" },
+  { nome: "Sammyni Spyderini", raridade: "Normal", ganho: "1.9M/s", valor: "R$ 2,50", img: "sammynispyderini.png", desc: "Versão normal" },
+  { nome: "Sammyni Spyderini Galaxy", raridade: "Galaxy", ganho: "2.2M/s", valor: "R$ 2,90", img: "losspyderinisgalaxy.png", desc: "Versão Galaxy" },
+  { nome: "Sammyni Spyderini Gold", raridade: "Gold", ganho: "2.5M/s", valor: "R$ 2,90", img: "sammynispyderinigold.png", desc: "Versão Gold" },
 
-  // --------------------------
   // NOVOS BRAINROTS SECRET
-  // --------------------------
-  { nome: "Los Tralaleritos", raridade: "Secret", ganho: "3.5M/s", valor: "R$ 4,30", img: "LosTralaleritos.png", desc: "Versão secreta Galaxy" },
-  { nome: "Chachechi", raridade: "Secret", ganho: "3.8M/a", valor: "R$ 4,00", img: "Chachechi.png", desc: "Ultra raro e secreto" },
-  { nome: "Sammyni Spyderini (Secret)", raridade: "Secret", ganho: "3.9M/s", valor: "R$ 4,40", img: "SammyniSpyderiniSecret.png", desc: "Versão secreta Gold" },
-  { nome: "Los Spyderini", raridade: "Secret", ganho: "3.8M/e", valor: "R$ 4,00", img: "LosSpyderini.png", desc: "Versão secreta Galaxy" },
-  { nome: "Extinct Tralalero", raridade: "Secret", ganho: "4.5M/a", valor: "R$ 6,50", img: "ExtinctTralalero.png", desc: "Edição extinta e secreta" },
-  { nome: "Quesadilla Crocodilo", raridade: "Secret", ganho: "6M/e", valor: "R$ 6,00", img: "QuesadillaCrocodilo.png", desc: "Bloodrot secreto e poderosíssimo" }
+  { nome: "Los Tralaleritos", raridade: "Secret", ganho: "3.5M/s", valor: "R$ 4,30", img: "lostralalelitosgalaxy.png", desc: "Versão secreta Galaxy" },
+  { nome: "Chachechi", raridade: "Secret", ganho: "3.8M/a", valor: "R$ 4,00", img: "chachechi38.png", desc: "Ultra raro e secreto" },
+  { nome: "Sammyni Spyderini (Secret)", raridade: "Secret", ganho: "3.9M/s", valor: "R$ 4,40", img: "sammynigold.png", desc: "Versão secreta Gold" },
+  { nome: "Los Spyderini", raridade: "Secret", ganho: "3.8M/e", valor: "R$ 4,00", img: "losspyderinisgalaxy.png", desc: "Versão secreta Galaxy" },
+  { nome: "Extinct Tralalero", raridade: "Secret", ganho: "4.5M/a", valor: "R$ 6,50", img: "quesadilha.png", desc: "Edição extinta e secreta" }
 ];
 
 // SELECIONA O CONTAINER DE CARDS
@@ -30,8 +26,6 @@ const container = document.getElementById("cards-container");
 brainrots.forEach((brainrot, index) => {
   const card = document.createElement("div");
   card.classList.add("card");
-
-  // Delay progressivo para fade-in
   card.style.animation = `fadeIn 0.5s ease ${(index * 0.1)}s forwards`;
 
   card.innerHTML = `
@@ -45,7 +39,7 @@ brainrots.forEach((brainrot, index) => {
   container.appendChild(card);
 });
 
-// ADICIONA KEYFRAMES DE FADE-IN VIA JS
+// KEYFRAMES DE FADE-IN VIA JS
 const styleSheet = document.createElement("style");
 styleSheet.innerText = `
 @keyframes fadeIn {
@@ -54,9 +48,7 @@ styleSheet.innerText = `
 }`;
 document.head.appendChild(styleSheet);
 
-// --------------------------
 // PARTICULAS NEON
-// --------------------------
 const particlesContainer = document.getElementById('particles-container');
 const colors = ['#8a2be2', '#b19cd9', '#4b0082', '#9b30ff'];
 
@@ -64,18 +56,11 @@ for (let i = 0; i < 50; i++) {
   const particle = document.createElement('div');
   particle.classList.add('particle');
 
-  const size = Math.random() * 6 + 4; // tamanho entre 4 e 10px
+  const size = Math.random() * 6 + 4;
   particle.style.width = `${size}px`;
   particle.style.height = `${size}px`;
   particle.style.background = colors[Math.floor(Math.random() * colors.length)];
 
   particle.style.top = `${Math.random() * window.innerHeight}px`;
-  particle.style.left = `${Math.random() * window.innerWidth}px`;
-
-  particle.style.animationDuration = `${Math.random() * 10 + 5}s`; // 5s a 15s
-  particle.style.animationDelay = `${Math.random() * 5}s`;
-
-  particlesContainer.appendChild(particle);
-}
-
+  particle.style.left = `${
 
