@@ -15,12 +15,12 @@ const brainrots = [
   // --------------------------
   // NOVOS BRAINROTS SECRET
   // --------------------------
-  { nome: "Los Tralaleritos", raridade: "Secret", ganho: "3.5M/s", valor: "R$ 4,30", img: "img/lostralalelitosgalaxy.png", desc: "Versão secreta Galaxy" },
-  { nome: "Chachechi", raridade: "Secret", ganho: "3.8M/a", valor: "R$ 4,00", img: "img/Chachechi38.png", desc: "Ultra raro e secreto" },
-  { nome: "Sammyni Spyderini", raridade: "Secret", ganho: "3.9M/s", valor: "R$ 4,40", img: "img/Sammynigold.png", desc: "Versão secreta Gold" },
-  { nome: "Los Spyderini", raridade: "Secret", ganho: "3.8M/e", valor: "R$ 4,00", img: "img/losspyderinisgalaxy.png", desc: "Versão secreta Galaxy" },
-  { nome: "Extinct Tralalero", raridade: "Secret", ganho: "4.5M/a", valor: "R$ 6,50", img: "img/tralaleloextintogalaxy.png", desc: "Edição extinta e secreta" },
-  { nome: "Quesadilla Crocodilo", raridade: "Secret", ganho: "6M/e", valor: "R$ 6,00", img: "img/Quesadilha.png", desc: "Bloodrot secreto e poderosíssimo" }
+  { nome: "Los Tralaleritos", raridade: "Secret", ganho: "3.5M/s", valor: "R$ 4,30", img: "LosTralaleritos.png", desc: "Versão secreta Galaxy" },
+  { nome: "Chachechi", raridade: "Secret", ganho: "3.8M/a", valor: "R$ 4,00", img: "Chachechi.png", desc: "Ultra raro e secreto" },
+  { nome: "Sammyni Spyderini (Secret)", raridade: "Secret", ganho: "3.9M/s", valor: "R$ 4,40", img: "SammyniSpyderiniSecret.png", desc: "Versão secreta Gold" },
+  { nome: "Los Spyderini", raridade: "Secret", ganho: "3.8M/e", valor: "R$ 4,00", img: "LosSpyderini.png", desc: "Versão secreta Galaxy" },
+  { nome: "Extinct Tralalero", raridade: "Secret", ganho: "4.5M/a", valor: "R$ 6,50", img: "ExtinctTralalero.png", desc: "Edição extinta e secreta" },
+  { nome: "Quesadilla Crocodilo", raridade: "Secret", ganho: "6M/e", valor: "R$ 6,00", img: "QuesadillaCrocodilo.png", desc: "Bloodrot secreto e poderosíssimo" }
 ];
 
 // SELECIONA O CONTAINER DE CARDS
@@ -77,5 +77,4 @@ for (let i = 0; i < 50; i++) {
 
   particlesContainer.appendChild(particle);
 }
-
 
