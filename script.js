@@ -1,6 +1,6 @@
 // LISTA DE BRAINROTS (com nomes, imagens, preço de venda e ganho por segundo)
 const brainrots = [
-  { nome: "Gattito Tacoto", raridade: "Galaxy", ganho: "2.9M/s", valor: "R$ 3,00", img: "img/Gattito Tacoto.png", desc: "Brainrot raro e poderoso" },
+  { nome: "Gattito Tacoto", raridade: "Galaxy", ganho: "2.9M/s", valor: "R$ 3,00", img: "Gattito Tacoto.png", desc: "Brainrot raro e poderoso" },
   { nome: "Job Job Job Sahur", raridade: "Gold", ganho: "5.7M/s", valor: "R$ 5,00", img: "img/JobJobJobSahur.png", desc: "Extremamente valioso" },
   { nome: "Karkerkar Kurkur", raridade: "Gold", ganho: "3.2M/s", valor: "R$ 4,00", img: "img/KarkerkarKurkur.png", desc: "Muito procurado" },
   { nome: "Las Vaquitas", raridade: "-", ganho: "3M/s", valor: "R$ 3,50", img: "img/LasVaquitas.png", desc: "Comum porém eficiente" },
@@ -77,3 +77,4 @@ for (let i = 0; i < 50; i++) {
 
   particlesContainer.appendChild(particle);
 }
+
