@@ -62,5 +62,10 @@ for (let i = 0; i < 50; i++) {
   particle.style.background = colors[Math.floor(Math.random() * colors.length)];
 
   particle.style.top = `${Math.random() * window.innerHeight}px`;
-  particle.style.left = `${
+  particle.style.left = `${Math.random() * window.innerWidth}px`;
 
+  particle.style.animationDuration = `${Math.random() * 10 + 5}s`;
+  particle.style.animationDelay = `${Math.random() * 5}s`;
+
+  particlesContainer.appendChild(particle);
+}
