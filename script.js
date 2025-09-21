@@ -1,13 +1,13 @@
 // LISTA DE BRAINROTS (com nomes, imagens, preço de venda e ganho por segundo)
 const brainrots = [
   { nome: "Gattito Tacoto", raridade: "Galaxy", ganho: "2.9M/s", valor: "R$ 3,00", img: "Gattito Tacoto.png", desc: "Brainrot raro e poderoso" },
-  { nome: "Job Job Job Sahur", raridade: "Gold", ganho: "5.7M/s", valor: "R$ 5,00", img: "JobJobJobSahur.png", desc: "Extremamente valioso" },
-  { nome: "Karkerkar Kurkur", raridade: "Gold", ganho: "3.2M/s", valor: "R$ 4,00", img: "KarkerkarKurkur.png", desc: "Muito procurado" },
-  { nome: "Las Vaquitas", raridade: "-", ganho: "3M/s", valor: "R$ 3,50", img: "LasVaquitas.png", desc: "Comum porém eficiente" },
-  { nome: "La Vaca Saturno Saturnita", raridade: "Galaxy", ganho: "2.1M/s", valor: "R$ 2,90", img: "LaVacaSaturnoSaturnita.png", desc: "Raro e exclusivo" },
-  { nome: "Los Hotspositos", raridade: "-", ganho: "20M/s", valor: "R$ 20,00", img: "LosHotspositos.png", desc: "Ultra raro" },
-  { nome: "Los Hotsposito", raridade: "-", ganho: "15M/s", valor: "R$ 15,00", img: "LosHotsposito.png", desc: "Ultra raro" },
-  { nome: "Los Tralalelitos", raridade: "Gold", ganho: "4.6M/s", valor: "R$ 4,50", img: "LosTralalelitos.png", desc: "Gold clássico" },
+  { nome: "Job Job Job Sahur", raridade: "Gold", ganho: "5.7M/s", valor: "R$ 5,00", img: "jobjobjobsahur.png", desc: "Extremamente valioso" },
+  { nome: "Karkerkar Kurkur", raridade: "Gold", ganho: "3.2M/s", valor: "R$ 4,00", img: "karkerkarkurkur.png", desc: "Muito procurado" },
+  { nome: "Las Vaquitas", raridade: "-", ganho: "3M/s", valor: "R$ 3,50", img: "lasvaquitas.png", desc: "Comum porém eficiente" },
+  { nome: "La Vaca Saturno Saturnita", raridade: "Galaxy", ganho: "2.1M/s", valor: "R$ 2,90", img: "lavacasaturnosaturnita.png", desc: "Raro e exclusivo" },
+  { nome: "Los Hotspositos", raridade: "-", ganho: "20M/s", valor: "R$ 20,00", img: "loshotspositos.png", desc: "Ultra raro" },
+  { nome: "Los Hotsposito", raridade: "-", ganho: "15M/s", valor: "R$ 15,00", img: "loshotsposito.png", desc: "Ultra raro" },
+  { nome: "Los Tralalelitos", raridade: "Gold", ganho: "4.6M/s", valor: "R$ 4,50", img: "lostralalelitos.png", desc: "Gold clássico" },
   { nome: "Sammyni Spyderini", raridade: "Normal", ganho: "1.9M/s", valor: "R$ 2,50", img: "SammyniSpyderini.png", desc: "Versão normal" },
   { nome: "Sammyni Spyderini Galaxy", raridade: "Galaxy", ganho: "2.2M/s", valor: "R$ 2,90", img: "SammyniSpyderiniGalaxy.png", desc: "Versão Galaxy" },
   { nome: "Sammyni Spyderini Gold", raridade: "Gold", ganho: "2.5M/s", valor: "R$ 2,90", img: "SammyniSpyderiniGold.png", desc: "Versão Gold" },
@@ -77,4 +77,5 @@ for (let i = 0; i < 50; i++) {
 
   particlesContainer.appendChild(particle);
 }
+
 
