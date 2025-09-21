@@ -8,7 +8,7 @@ const brainrots = [
   { nome: "Los Hotsposito", raridade: "-", ganho: "15M/s", valor: "R$ 15,00", img: "loshotsposito.png", desc: "Ultra raro" },
   { nome: "Los Tralalelitos", raridade: "Gold", ganho: "4.6M/s", valor: "R$ 4,50", img: "lostralalelitos.png", desc: "Gold clássico" },
   { nome: "Sammyni Spyderini", raridade: "Normal", ganho: "1.9M/s", valor: "R$ 2,50", img: "sammynispyderini.png", desc: "Versão normal" },
-  { nome: "Sammyni Spyderini Galaxy", raridade: "Galaxy", ganho: "2.2M/s", valor: "R$ 2,90", img: "losspyderinisgalaxy.png", desc: "Versão Galaxy" },
+  { nome: "Sammyni Spyderini Galaxy", raridade: "Galaxy", ganho: "2.2M/s", valor: "R$ 2,90", img: "sammynispyderinigalaxy.png", desc: "Versão Galaxy" },
   { nome: "Sammyni Spyderini Gold", raridade: "Gold", ganho: "2.5M/s", valor: "R$ 2,90", img: "sammynispyderinigold.png", desc: "Versão Gold" },
 
   // NOVOS BRAINROTS SECRET
@@ -69,3 +69,4 @@ for (let i = 0; i < 50; i++) {
 
   particlesContainer.appendChild(particle);
 }
+
